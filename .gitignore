@@ -3,7 +3,7 @@ logs/
 runtime/
 
 # Local machine configuration
-configs/session.toml
+#configs/session.toml
 
 # Python
 __pycache__/

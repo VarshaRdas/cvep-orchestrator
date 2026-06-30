@@ -1,0 +1,31 @@
+[python]
+executable = "C:/Users/varsh/miniconda3/envs/dp-cvep-new/python.exe"
+
+[paths]
+control_room = "C:/Users/varsh/Desktop/Varsha/Lab_EEG/2025_FaPra_final/cVEP-Unity/cvep_speller_env/dp-control-room"
+decoder = "C:/Users/varsh/Desktop/Varsha/Lab_EEG/2025_FaPra_final/cVEP-Unity/cvep_speller_env/dp-cvep-decoder"
+speller = "C:/Users/varsh/Desktop/Varsha/Lab_EEG/2025_FaPra_final/cVEP-Unity/cvep_speller_env/dp-cvep-speller"
+decoder_config = "C:/Users/varsh/Desktop/Varsha/Lab_EEG/2025_FaPra_final/cVEP-Unity/cvep_speller_env/dp-cvep-decoder/configs/decoder_unity.toml"
+unity_exe = "C:/Users/varsh/Desktop/Varsha/Lab_EEG/Lab_Unity/BCI_Unity_build/BCI-unity-1.exe"
+
+[streams]
+eeg = "obci_eeg1"
+decoder = "cvep-decoder-stream"
+
+[ports]
+log_server = 9020
+decoder = 8083
+speller = 8084
+unity_marker_bridge = 9098
+decoder_marker = 9099
+
+[timeouts]
+module_start_s = 30.0
+eeg_stream_s = 120.0
+model_create_s = 30.0
+model_load_s = 30.0
+decoder_connect_s = 45.0
+decode_start_s = 15.0
+unity_startup_s = 5.0
+shutdown_s = 5.0
+
