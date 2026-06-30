@@ -1,0 +1,12 @@
+# Runtime artifacts
+logs/
+runtime/
+
+# Local machine configuration
+configs/session.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
